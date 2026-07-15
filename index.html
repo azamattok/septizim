@@ -1,0 +1,604 @@
+<!-- ЗАМЕНИТЬ ПОСЛЕ ПУБЛИКАЦИИ: SITE_URL -->
+<!-- Пример: замените все вхождения https://your-domain.kz/ на реальный адрес страницы после публикации -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Септизим — биоактиватор для септиков и выгребных ям</title>
+<meta name="description" content="Биоактиватор «Септизим» помогает уменьшить неприятный запах, ускоряет разложение органических отходов и поддерживает работу септика и выгребной ямы. Заказ на Kaspi.kz.">
+<link rel="canonical" href="https://your-domain.kz/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Септизим — биоактиватор для септиков и выгребных ям">
+<meta property="og:description" content="Помогает уменьшить неприятный запах и ускоряет естественное разложение органических отходов. Результат зависит от объёма системы и соблюдения инструкции.">
+<meta property="og:url" content="https://your-domain.kz/">
+<meta property="og:image" content="https://resources.cdn-kaspi.kz/img/m/p/p03/pfb/142664510.png?format=gallery-large">
+
+<!-- Favicon (data-иконка) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23114B4F'/%3E%3Cpath d='M32 12c8 8 14 15 14 24a14 14 0 0 1-28 0c0-9 6-16 14-24z' fill='%23CFE8DC'/%3E%3C/svg%3E">
+
+<style>
+  :root{
+    --bg:#FAF7F0;
+    --surface:#FFFFFF;
+    --ink:#10302E;
+    --ink-soft:#4C635F;
+    --primary:#114B4F;
+    --primary-dark:#0A3336;
+    --blue:#2E7D9C;
+    --blue-soft:#E4EFF3;
+    --lime:#C7D94E;
+    --kaspi:#E4231C;
+    --kaspi-dark:#B81913;
+    --line:#E5E0D2;
+    --radius:18px;
+    --shadow:0 12px 30px -14px rgba(16,48,46,0.25);
+    --maxw:1080px;
+    --font-display:"Fraunces",Georgia,"Times New Roman",serif;
+    --font-body:"Manrope","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --font-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--font-body);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    padding-bottom:74px; /* место под фиксированную мобильную панель */
+  }
+  @font-face{
+    /* системный фолбэк без внешних библиотек — Fraunces/Manrope не подключаются извне намеренно */
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  section{padding:64px 0}
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--blue);
+    font-weight:600;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+  }
+  .eyebrow::before{content:"";width:16px;height:1.5px;background:var(--blue)}
+  h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.14;margin:0 0 14px;color:var(--primary-dark)}
+  h1{font-size:clamp(30px,6vw,48px);letter-spacing:-.01em}
+  h2{font-size:clamp(24px,4.4vw,34px)}
+  h3{font-size:19px;margin-bottom:8px}
+  p{margin:0 0 14px;color:var(--ink-soft)}
+  .lead{font-size:17px;max-width:52ch}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:40;
+    background:rgba(250,247,240,.9);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-row{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;max-width:var(--maxw);margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:600;font-size:19px;color:var(--primary-dark)}
+  .brand-mark{width:30px;height:30px;border-radius:9px;background:var(--primary);display:flex;align-items:center;justify-content:center}
+  .brand-mark svg{width:17px;height:17px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:14px 26px;border-radius:999px;font-weight:700;font-size:15.5px;
+    text-decoration:none;border:none;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease;
+    font-family:var(--font-body);
+  }
+  .btn:active{transform:scale(.97)}
+  .btn-kaspi{background:var(--kaspi);color:#fff;box-shadow:0 10px 22px -8px rgba(228,35,28,.55)}
+  .btn-kaspi:hover{background:var(--kaspi-dark)}
+  .btn-sm{padding:10px 18px;font-size:14px}
+  .btn-ghost{background:transparent;color:var(--primary-dark);border:1.5px solid var(--line)}
+
+  /* Hero */
+  .hero{position:relative;padding:52px 0 40px;overflow:hidden}
+  .hero-flow{position:absolute;inset:0;z-index:0;opacity:.5;pointer-events:none}
+  .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr;gap:34px;align-items:center}
+  .hero-copy .eyebrow{margin-bottom:16px}
+  .trust-line{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:13.5px;color:var(--ink-soft)}
+  .trust-line svg{width:16px;height:16px;flex-shrink:0;color:var(--blue)}
+  .hero-media{position:relative;background:var(--surface);border-radius:24px;box-shadow:var(--shadow);padding:26px;border:1px solid var(--line)}
+  .hero-media img{border-radius:16px;margin:0 auto}
+  .hero-media-fallback{
+    aspect-ratio:1/1;border-radius:16px;background:var(--blue-soft);
+    display:flex;align-items:center;justify-content:center;color:var(--blue);
+    font-family:var(--font-mono);font-size:13px;text-align:center;padding:20px;
+  }
+  .pill-badge{
+    position:absolute;top:-14px;right:18px;background:var(--lime);color:var(--primary-dark);
+    font-family:var(--font-mono);font-size:12px;font-weight:700;padding:7px 14px;border-radius:999px;
+    box-shadow:0 8px 18px -6px rgba(0,0,0,.2);
+  }
+
+  /* Problem cards */
+  .problem-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:30px}
+  .problem-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px;display:flex;gap:14px;align-items:flex-start;
+  }
+  .problem-icon{width:38px;height:38px;border-radius:11px;background:var(--blue-soft);color:var(--blue);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .problem-icon svg{width:19px;height:19px}
+  .problem-card p{margin:0;color:var(--ink);font-size:15px;font-weight:600}
+
+  /* Explanation */
+  .explain{
+    background:var(--primary);color:#fff;border-radius:28px;padding:38px 26px;margin-top:8px;position:relative;overflow:hidden;
+  }
+  .explain h2{color:#fff}
+  .explain p{color:rgba(255,255,255,.82)}
+  .explain-tag{
+    font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+    background:rgba(255,255,255,.12);display:inline-block;padding:6px 12px;border-radius:999px;margin-bottom:14px;
+  }
+
+  /* Video */
+  .video-wrap{display:flex;justify-content:center;margin-top:26px}
+  .video-frame{
+    width:min(320px,88vw);border-radius:32px;background:#0d1f1e;padding:12px;box-shadow:var(--shadow);
+    border:1px solid #16302e;
+  }
+  .video-frame video{width:100%;border-radius:22px;background:#000;aspect-ratio:9/16;object-fit:cover}
+
+  /* Кадры из видео */
+  .frame-strip{display:grid;grid-template-columns:1fr;gap:14px;margin-top:28px}
+  .frame-strip figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+  .frame-strip img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover}
+  .frame-strip figcaption{padding:12px 14px;font-size:13.5px;color:var(--ink-soft)}
+  @media (min-width:640px){.frame-strip{grid-template-columns:repeat(3,1fr)}}
+
+  /* Advantages */
+  .adv-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:28px}
+  .adv-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .adv-num{font-family:var(--font-mono);font-size:12px;color:var(--blue);margin-bottom:10px;display:block}
+  .adv-card h3{font-size:16.5px}
+  .adv-card p{font-size:14.5px;margin:0}
+
+  /* How to apply */
+  .steps{counter-reset:step;margin-top:28px}
+  .step{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .step:last-child{border-bottom:none}
+  .step-num{
+    counter-increment:step;font-family:var(--font-mono);font-weight:700;color:var(--primary);
+    width:34px;height:34px;border-radius:50%;border:1.5px solid var(--primary);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:14px;
+  }
+  .step-num::before{content:counter(step)}
+  .callout{
+    margin-top:22px;background:#FFF7DE;border:1px solid #EDDB9E;border-radius:16px;padding:16px 18px;
+    display:flex;gap:12px;align-items:flex-start;font-size:14.5px;
+  }
+  .callout svg{width:18px;height:18px;flex-shrink:0;color:#9C7A1F;margin-top:2px}
+  .callout strong{color:var(--primary-dark)}
+
+  /* Why smell returns */
+  .compare{display:grid;grid-template-columns:1fr;gap:14px;margin-top:26px}
+  .compare-card{border-radius:var(--radius);padding:22px;border:1px solid var(--line);background:var(--surface)}
+  .compare-card.a{border-top:4px solid var(--blue)}
+  .compare-card.b{border-top:4px solid var(--lime)}
+  .compare-label{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);margin-bottom:8px;display:block}
+  .note-specialist{font-size:14px;color:var(--ink-soft);margin-top:18px;padding-top:18px;border-top:1px dashed var(--line)}
+
+  /* Economics */
+  .quote-box{
+    background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:34px 26px;
+    text-align:left;position:relative;margin-top:8px;
+  }
+  .quote-box::before{content:"";position:absolute;left:26px;top:22px;width:34px;height:3px;background:var(--lime)}
+  .quote-box p{font-family:var(--font-display);font-size:clamp(18px,3.2vw,23px);color:var(--primary-dark);margin:16px 0 0;line-height:1.35}
+
+  /* Objections / FAQ accordion */
+  .acc{margin-top:26px;border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-q{
+    width:100%;text-align:left;background:none;border:none;padding:18px 4px;
+    display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;
+    font-family:var(--font-body);font-weight:700;font-size:15.5px;color:var(--primary-dark);
+  }
+  .acc-q .plus{flex-shrink:0;width:22px;height:22px;position:relative}
+  .acc-q .plus::before,.acc-q .plus::after{content:"";position:absolute;background:var(--primary);border-radius:2px;transition:transform .2s ease}
+  .acc-q .plus::before{left:0;top:50%;width:22px;height:2px;margin-top:-1px}
+  .acc-q .plus::after{top:0;left:50%;width:2px;height:22px;margin-left:-1px}
+  .acc-item.open .acc-q .plus::after{transform:rotate(90deg);opacity:0}
+  .acc-a{max-height:0;overflow:hidden;transition:max-height .25s ease}
+  .acc-a p{padding:0 4px 18px;margin:0;font-size:14.5px}
+
+  /* Final CTA */
+  .final-cta{
+    background:var(--primary-dark);color:#fff;border-radius:28px;padding:48px 26px;text-align:center;
+    background-image:radial-gradient(circle at 20% 20%, rgba(199,217,78,.14), transparent 55%);
+  }
+  .final-cta h2{color:#fff}
+  .final-cta p{color:rgba(255,255,255,.78);max-width:48ch;margin-left:auto;margin-right:auto}
+  .final-cta .btn-kaspi{margin-top:10px}
+
+  /* Footer */
+  footer{padding:40px 0 30px;border-top:1px solid var(--line)}
+  footer .disclaimer{font-size:12.5px;color:var(--ink-soft);max-width:70ch}
+  footer .foot-brand{font-family:var(--font-display);font-weight:600;color:var(--primary-dark);margin-bottom:10px}
+
+  /* Sticky mobile bar */
+  .mobile-bar{
+    position:fixed;bottom:0;left:0;right:0;z-index:50;
+    background:var(--surface);border-top:1px solid var(--line);
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    display:flex;
+  }
+  .mobile-bar .btn{width:100%}
+  @media (min-width:860px){
+    .mobile-bar{display:none}
+    body{padding-bottom:0}
+    .hero-grid{grid-template-columns:1.05fr .95fr;gap:50px}
+    .problem-grid{grid-template-columns:repeat(3,1fr)}
+    .adv-grid{grid-template-columns:repeat(3,1fr)}
+    .compare{grid-template-columns:1fr 1fr}
+  }
+  @media (min-width:640px) and (max-width:859px){
+    .problem-grid{grid-template-columns:repeat(2,1fr)}
+    .adv-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+  @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2518168825295350');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2518168825295350&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<header class="site">
+  <div class="header-row">
+    <div class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3c5 5 8 9 8 13.5A8 8 0 0 1 4 16.5C4 12 7 8 12 3z" fill="#CFE8DC"/></svg>
+      </span>
+      Септизим
+    </div>
+    <a href="https://kaspi.kz/shop/p/bioaktivator-septizim-dlja-septikov-i-vygrebnyh-jam-167388454/?c=710000000&m=30406159&ms=true"
+       class="btn btn-kaspi btn-sm kaspi-checkout-link" target="_blank" rel="noopener noreferrer">Kaspi.kz →</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- 1. Первый экран -->
+  <section class="hero">
+    <svg class="hero-flow" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M-20 420 C 180 380, 260 460, 420 400 S 700 320, 830 380" stroke="#2E7D9C" stroke-opacity="0.15" stroke-width="2" fill="none"/>
+      <path d="M-20 460 C 200 430, 300 500, 460 440 S 720 380, 830 430" stroke="#114B4F" stroke-opacity="0.12" stroke-width="2" fill="none"/>
+      <circle cx="120" cy="90" r="3" fill="#C7D94E" opacity=".5"/>
+      <circle cx="640" cy="60" r="4" fill="#2E7D9C" opacity=".35"/>
+      <circle cx="700" cy="150" r="2.4" fill="#114B4F" opacity=".3"/>
+    </svg>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Для септиков и выгребных ям</span>
+        <h1>Запах из септика возвращается даже после откачки?</h1>
+        <p class="lead">Причина может быть не только в заполненной яме, а в накоплении органического осадка. Биоактиватор «Септизим» помогает ускорить естественное разложение отходов и поддерживать работу септика.</p>
+        <a href="https://kaspi.kz/shop/p/bioaktivator-septizim-dlja-septikov-i-vygrebnyh-jam-167388454/?c=710000000&m=30406159&ms=true"
+           class="btn btn-kaspi kaspi-checkout-link" target="_blank" rel="noopener noreferrer">Посмотреть цену и заказать на Kaspi</a>
+        <div class="trust-line">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" stroke="currentColor" stroke-width="1.6"/></svg>
+          Заказ и доставка через Kaspi.kz
+        </div>
+      </div>
+      <div class="hero-media">
+        <span class="pill-badge">биоактиватор · порошок</span>
+        <img src="https://resources.cdn-kaspi.kz/img/m/p/p03/pfb/142664510.png?format=gallery-large"
+             alt="Биоактиватор Септизим для септиков и выгребных ям"
+             onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'hero-media-fallback',textContent:'Изображение товара — вставьте фото упаковки «Септизим»'}))">
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Знакомая ситуация -->
+  <section class="wrap">
+    <span class="eyebrow">Знакомая ситуация?</span>
+    <h2>Если хотя бы часть этого — про вас</h2>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <span class="problem-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3c2 3 6 6 6 10a6 6 0 1 1-12 0c0-4 4-7 6-10z" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <p>Неприятный запах ощущается уже возле дома</p>
+      </div>
+      <div class="problem-card">
+        <span class="problem-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 1 1 16 0 8 8 0 0 1-16 0z" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <p>После откачки проблема быстро возвращается</p>
+      </div>
+      <div class="problem-card">
+        <span class="problem-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M6 20V10l6-6 6 6v10" stroke="currentColor" stroke-width="1.6"/><path d="M9 20v-6h6v6" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <p>Септик стал наполняться заметно быстрее</p>
+      </div>
+      <div class="problem-card">
+        <span class="problem-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18h16M4 14h16M6 10h12" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <p>На дне и стенках скопился плотный осадок</p>
+      </div>
+      <div class="problem-card">
+        <span class="problem-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4v10m0 0l-4-4m4 4l4-4" stroke="currentColor" stroke-width="1.6"/><path d="M5 18h14" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <p>Стоки уходят медленнее, трубы «тормозят»</p>
+      </div>
+      <div class="problem-card">
+        <span class="problem-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="7" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M9 7V5h6v2" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <p>Приходится всё чаще платить за ассенизатора</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Причина -->
+  <section class="wrap">
+    <div class="explain">
+      <span class="explain-tag">Почему так происходит</span>
+      <h2>Откачка решает не всю проблему</h2>
+      <p>Откачка удаляет накопившееся содержимое, но не всегда полностью решает проблему органического налёта и твёрдого осадка на стенках и дне системы. Именно этот осадок часто становится источником запаха уже через некоторое время.</p>
+      <p>Биоактиватор «Септизим» содержит компоненты, которые при подходящих условиях помогают перерабатывать органические отходы — поддерживая естественные процессы разложения внутри септика или выгребной ямы.</p>
+    </div>
+  </section>
+
+  <!-- 4. Видео -->
+  <section class="wrap" id="video">
+    <span class="eyebrow">Демонстрация</span>
+    <h2>Посмотрите, как применяется «Септизим»</h2>
+    <p class="lead">Короткое видео о том, как выглядит применение биоактиватора.</p>
+    <div class="video-wrap">
+      <div class="video-frame">
+        <video controls playsinline preload="metadata">
+          <source src="video.mp4" type="video/mp4">
+          Ваш браузер не поддерживает воспроизведение видео.
+        </video>
+      </div>
+    </div>
+
+    <div class="frame-strip">
+      <figure>
+        <img src="img/septizim-01.jpg" alt="Кадр из видео: применение биоактиватора Септизим" loading="lazy">
+        <figcaption>Подготовка средства перед внесением в систему</figcaption>
+      </figure>
+      <figure>
+        <img src="img/septizim-02.jpg" alt="Кадр из видео: внесение Септизим в систему" loading="lazy">
+        <figcaption>Внесение биоактиватора согласно инструкции</figcaption>
+      </figure>
+      <figure>
+        <img src="img/septizim-03.jpg" alt="Кадр из видео: применение Септизим для септика" loading="lazy">
+        <figcaption>Уход за септиком и выгребной ямой</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5. Преимущества -->
+  <section class="wrap">
+    <span class="eyebrow">Что даёт регулярное применение</span>
+    <h2>Поддержка системы, а не разовый эффект</h2>
+    <div class="adv-grid">
+      <div class="adv-card"><span class="adv-num">01</span><h3>Меньше запаха</h3><p>Помогает уменьшить неприятный запах при регулярном применении.</p></div>
+      <div class="adv-card"><span class="adv-num">02</span><h3>Быстрее разложение</h3><p>Ускоряет естественное разложение органических отходов.</p></div>
+      <div class="adv-card"><span class="adv-num">03</span><h3>Меньше осадка</h3><p>Помогает уменьшить объём твёрдого осадка на дне и стенках.</p></div>
+      <div class="adv-card"><span class="adv-num">04</span><h3>Стабильный отток</h3><p>Поддерживает пропускную способность системы.</p></div>
+      <div class="adv-card"><span class="adv-num">05</span><h3>Просто применять</h3><p>Не требует спецоборудования и вызова специалиста.</p></div>
+      <div class="adv-card"><span class="adv-num">06</span><h3>Для регулярного ухода</h3><p>Подходит как часть планового обслуживания системы.</p></div>
+    </div>
+  </section>
+
+  <!-- 6. Как применять -->
+  <section class="wrap">
+    <span class="eyebrow">Как применять</span>
+    <h2>Пять простых шагов</h2>
+    <div class="steps">
+      <div class="step"><span class="step-num"></span><p>Ознакомьтесь с дозировкой, указанной на упаковке товара.</p></div>
+      <div class="step"><span class="step-num"></span><p>Подготовьте средство согласно инструкции производителя.</p></div>
+      <div class="step"><span class="step-num"></span><p>Внесите его в септик, выгребную яму или через канализацию — только если это допускает инструкция.</p></div>
+      <div class="step"><span class="step-num"></span><p>Соблюдайте рекомендованную периодичность применения.</p></div>
+      <div class="step"><span class="step-num"></span><p>Не смешивайте одновременно с агрессивными хлорсодержащими средствами, если это запрещено инструкцией.</p></div>
+    </div>
+    <div class="callout">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M12 9v4m0 4h.01M10.3 3.9L2.6 17a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" stroke="currentColor" stroke-width="1.6"/></svg>
+      <p><strong>Точная дозировка зависит от объёма системы</strong> и указана на упаковке товара.</p>
+    </div>
+  </section>
+
+  <!-- 7. Почему запах может вернуться -->
+  <section class="wrap">
+    <span class="eyebrow">Откачка ≠ биоактивация</span>
+    <h2>Почему после откачки запах может вернуться</h2>
+    <div class="compare">
+      <div class="compare-card a">
+        <span class="compare-label">Откачка</span>
+        <p>Удаляет накопившуюся массу из септика или ямы. Решает вопрос объёма, но не всегда убирает налёт и осадок на стенках, из-за которого запах может появиться снова.</p>
+      </div>
+      <div class="compare-card b">
+        <span class="compare-label">Биоактивация</span>
+        <p>Помогает поддерживать процессы переработки органики между откачками, работая на регулярной основе, а не как разовое решение.</p>
+      </div>
+    </div>
+    <p class="note-specialist">Если проблема связана с серьёзным засором или неисправностью системы, а не только с накоплением осадка — обратитесь к специалисту.</p>
+  </section>
+
+  <!-- 8. Экономическая логика -->
+  <section class="wrap">
+    <span class="eyebrow">Логика ухода</span>
+    <div class="quote-box">
+      <p>Регулярный уход за системой может оказаться выгоднее, чем постоянно бороться с запахом и слишком часто вызывать ассенизатора.</p>
+    </div>
+  </section>
+
+  <!-- 9. Возражения -->
+  <section class="wrap">
+    <span class="eyebrow">Частые вопросы перед покупкой</span>
+    <h2>Отвечаем на возражения</h2>
+    <div class="acc" data-accordion>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Поможет ли сразу?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Результат зависит от объёма системы, температуры, состава отходов и соблюдения инструкции — заметный эффект обычно проявляется постепенно при регулярном применении.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Можно ли использовать после откачки?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Да, применение биоактиватора после откачки часто рассматривается как часть ухода за системой. Точные рекомендации смотрите в инструкции на упаковке.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Подходит ли для выгребной ямы?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Товар предназначен для септиков и выгребных ям — назначение указано в карточке товара на Kaspi.kz.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Что может снизить эффективность бактерий?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Как правило — экстремальные температуры и агрессивная химия. За точным перечнем ограничений и условий обращайтесь к инструкции производителя на упаковке.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Нужно ли всё равно откачивать септик?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Биоактиватор поддерживает процессы переработки органики, но при заполнении системы откачка может по-прежнему потребоваться.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Безопасно ли средство для труб?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Информация о совместимости с материалами труб указывается производителем в инструкции на упаковке товара.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Как хранить?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Следуйте условиям хранения, указанным на упаковке — обычно это сухое место, недоступное для детей.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FAQ -->
+  <section class="wrap">
+    <span class="eyebrow">FAQ</span>
+    <h2>Ещё вопросы</h2>
+    <div class="acc" data-accordion>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Что такое биоактиватор «Септизим»?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Это средство в форме порошка для септиков и выгребных ям, которое поддерживает естественные процессы переработки органических отходов. Подробные характеристики — в карточке товара на Kaspi.kz.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Как часто нужно применять средство?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Периодичность применения указана в инструкции на упаковке и зависит от объёма и нагрузки на систему.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Можно ли использовать зимой?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Условия применения при низких температурах указаны производителем — ознакомьтесь с инструкцией перед использованием в холодный сезон.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Подходит ли для бани, базы отдыха или гостевого дома?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Средство подходит для частных и небольших коммерческих объектов, где используются септики и выгребные ямы, в соответствии с инструкцией.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Что делать, если запах не проходит долгое время?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Проверьте объём и состояние системы. Если проблема сохраняется длительное время, вероятна неисправность или засор — в этом случае стоит обратиться к специалисту.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Можно ли сочетать с другими средствами для септика?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Совместимость с другими средствами уточняйте в инструкции на упаковке — не рекомендуется смешивать с агрессивной хлорсодержащей химией без соответствующего указания производителя.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Где посмотреть точный состав и инструкцию?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Полное описание, характеристики и инструкция указаны в карточке товара на Kaspi.kz.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q" type="button"><span>Как оформить заказ?</span><span class="plus"></span></button>
+        <div class="acc-a"><p>Перейдите по кнопке «Заказать на Kaspi» — оформление, оплата и доставка происходят на стороне Kaspi.kz.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Финальный CTA -->
+  <section class="wrap">
+    <div class="final-cta">
+      <h2>Не ждите, пока запах снова станет проблемой</h2>
+      <p>Перейдите на Kaspi, посмотрите актуальную цену, характеристики и отзывы покупателей.</p>
+      <a href="https://kaspi.kz/shop/p/bioaktivator-septizim-dlja-septikov-i-vygrebnyh-jam-167388454/?c=710000000&m=30406159&ms=true"
+         class="btn btn-kaspi kaspi-checkout-link" target="_blank" rel="noopener noreferrer">Заказать «Септизим» на Kaspi</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">Септизим</div>
+    <p class="disclaimer">Результат применения зависит от объёма системы, температуры, состава отходов и соблюдения инструкции. Информация на странице носит ознакомительный характер. Точные характеристики, состав и инструкция по применению указаны на упаковке товара и в карточке товара на Kaspi.kz. Заказ, оплата и доставка осуществляются через Kaspi.kz.</p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a href="https://kaspi.kz/shop/p/bioaktivator-septizim-dlja-septikov-i-vygrebnyh-jam-167388454/?c=710000000&m=30406159&ms=true"
+     class="btn btn-kaspi kaspi-checkout-link" target="_blank" rel="noopener noreferrer">Купить на Kaspi</a>
+</div>
+
+<script>
+  // Сохранение входящих UTM-меток в sessionStorage (для последующего расширения аналитики)
+  (function () {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+      var utmData = {};
+      var hasUtm = false;
+      utmKeys.forEach(function (key) {
+        var value = params.get(key);
+        if (value) { utmData[key] = value; hasUtm = true; }
+      });
+      if (hasUtm) {
+        sessionStorage.setItem('incoming_utm', JSON.stringify(utmData));
+      }
+    } catch (e) { /* sessionStorage недоступен — пропускаем без ошибок */ }
+  })();
+
+  // Аккордеон для блока возражений и FAQ
+  document.querySelectorAll('[data-accordion]').forEach(function (group) {
+    group.querySelectorAll('.acc-item').forEach(function (item) {
+      var q = item.querySelector('.acc-q');
+      var a = item.querySelector('.acc-a');
+      q.addEventListener('click', function () {
+        var isOpen = item.classList.contains('open');
+        group.querySelectorAll('.acc-item.open').forEach(function (openItem) {
+          openItem.classList.remove('open');
+          openItem.querySelector('.acc-a').style.maxHeight = null;
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+          a.style.maxHeight = a.scrollHeight + 'px';
+        }
+      });
+    });
+  });
+</script>
+
+<!-- Единый обработчик события InitiateCheckout для всех Kaspi-кнопок -->
+<script>
+  document.querySelectorAll('.kaspi-checkout-link').forEach(function (link) {
+    link.addEventListener('click', function () {
+      if (typeof fbq === 'function') {
+        fbq('track', 'InitiateCheckout', {
+          content_name: 'Биоактиватор Септизим для септиков и выгребных ям',
+          content_type: 'product',
+          content_ids: ['167388454'],
+          currency: 'KZT'
+        });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
